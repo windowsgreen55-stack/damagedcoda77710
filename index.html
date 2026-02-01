@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>damagedcoda77710</title>
+
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  font-family: "Comic Sans MS", cursive;
+  color:white;
+  text-align:center;
+  background:linear-gradient(45deg, red, blue, lime, yellow, magenta);
+  background-size:400% 400%;
+  animation:bg 8s linear infinite;
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+h1{
+  font-size:55px;
+  margin-top:15px;
+  text-shadow:0 0 15px black;
+  animation:shake .6s infinite alternate;
+}
+
+@keyframes shake{
+  from{transform:rotate(-2deg)}
+  to{transform:rotate(2deg)}
+}
+
+.float{
+  position:absolute;
+  font-size:26px;
+  animation:floatUp 14s linear infinite;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(110vh)}
+  to{transform:translateY(-200px)}
+}
+
+.spin{
+  position:absolute;
+  width:120px;
+  animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(360deg)}
+}
+
+.warn{
+  position:fixed;
+  bottom:5px;
+  width:100%;
+  font-size:13px;
+  opacity:.8;
+}
+</style>
+</head>
+
+<body>
+
+<h1>⚠ damagedcoda77710 ⚠</h1>
+<p>SITE TOTALMENTE NORMAL E CONFIÁVEL</p>
+
+<!-- textos voando -->
+<div class="float" style="left:10%">DOWNLOAD DE RAM</div>
+<div class="float" style="left:35%; animation-delay:3s;">VOCÊ GANHOU ALGO</div>
+<div class="float" style="left:60%; animation-delay:6s;">CLIQUE NÃO CLIQUE</div>
+<div class="float" style="left:80%; animation-delay:2s;">VÍRUS DO BEM</div>
+
+<!-- GIFs do seu HTML original -->
+<img class="spin" src="https://files.strawcdn.com/straw/cVjzlpjhDJuhgrjzNbJt.gif" style="top:20%; left:5%;">
+<img class="spin" src="https://files.strawcdn.com/straw/ZcWkAVLrbdiMafZcaaqe.gif" style="top:60%; left:80%; animation-duration:12s;">
+<img class="spin" src="https://files.strawcdn.com/straw/ShvRfSlNbTdpNuhFdIUe.gif" style="top:40%; left:40%; animation-duration:5s;">
+
+<div class="warn">⚠ olhos podem doer | energia caótica detectada ⚠</div>
+
+<script>
+/* efeito visual que parece "coisa rodando", mas é leve */
+setInterval(()=>{
+  document.body.style.filter =
+    `hue-rotate(${Math.random()*360}deg) contrast(1.1)`;
+},1500);
+
+/* elementos fantasmas invisíveis (quase zero custo) */
+for(let i=0;i<20;i++){
+  let d=document.createElement("div");
+  d.style.position="absolute";
+  d.style.width="1px";
+  d.style.height="1px";
+  d.style.left=Math.random()*window.innerWidth+"px";
+  d.style.top=Math.random()*window.innerHeight+"px";
+  d.style.opacity="0.02";
+  d.style.background="white";
+  document.body.appendChild(d);
+}
+</script>
+
+</body>
+</html>
